@@ -1,4 +1,4 @@
-<h1 align="center"> Hi There! My name is Róger 🍚 </h1>
+<h1 align="center"> Hi There! 🍚 </h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -10,7 +10,6 @@
   <tr>
     <td>
       <ul>
-        <li><b>Name:</b> Róger Gabriel</li>
         <li><b>Profession:</b> Full Stack Developer - LuizaLabs 🏢 </li>
         <li><b>Like:</b> Code, Coffee, Rice, Counter-Strike, LOL and Barbecue</li>
         <li><b>Graduation:</b> Currently studying ADS 

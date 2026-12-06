@@ -39,11 +39,6 @@
   <img src="https://img.shields.io/badge/git%20-%23000000.svg?&style=for-the-badge&logo=git"/>
   <img src="https://img.shields.io/badge/linux%20-%23000000.svg?&style=for-the-badge&logo=linux"/>
 </div>
-<h1 align="center"> Stats </h1>
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Robison-Aranha&show_icons=true&count_private=true&hide_border=true&title_color=f8f408&icon_color=ff0101&text_color=c9d1d9&bg_color=000000" alt="Robison-Aranha GitHub stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Robison-Aranha&layout=compact&hide_border=true&title_color=f8f408&text_color=c9d1d9&bg_color=000000" />
-</div>
 <h1 align="center" >  Contacts </h1>
 <div align="center">
  <img src="https://img.shields.io/badge/rojooooooooooooooooooooooooooooo%20-%237289DA.svg?&style=for-the-badge&logo=discord&logoColor=white"/>

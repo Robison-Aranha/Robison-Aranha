@@ -39,13 +39,6 @@
   <img src="https://img.shields.io/badge/git%20-%23000000.svg?&style=for-the-badge&logo=git"/>
   <img src="https://img.shields.io/badge/linux%20-%23000000.svg?&style=for-the-badge&logo=linux"/>
 </div>
-<h1 align="center" >  Contacts </h1>
-<div align="center">
- <img src="https://img.shields.io/badge/rojooooooooooooooooooooooooooooo%20-%237289DA.svg?&style=for-the-badge&logo=discord&logoColor=white"/>
- <a href="https://steamcommunity.com/profiles/76561198982561739/">
-  <img src="https://img.shields.io/badge/Rice%20-%2300599C.svg?&style=for-the-badge&logo=steam&logoColor=white"/>
- </a>
-</div>
 
 
 
